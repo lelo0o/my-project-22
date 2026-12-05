@@ -1,0 +1,26 @@
+{
+    "[chatagent]": {
+        "js/ts.suggest.completeFunctionCalls": true,
+        "js/ts.implementationsCodeLens.enabled": true,
+        "js/ts.implementationsCodeLens.showOnAllClassMethods": true,
+        "js/ts.implementationsCodeLens.showOnInterfaceMethods": true,
+        "js/ts.referencesCodeLens.showOnAllFunctions": true,
+        "js/ts.referencesCodeLens.enabled": true,
+        "files.autoGuessEncoding": true,
+        "editor.suggest.preview": true
+    },
+    "CodeGPT.showAgentTerminal": true,
+    "vim.vimrc.path": "vim.vimrc.path",
+    "vim.vimrc.enable": true,
+    "vim.useSystemClipboard": true,
+    "vim.targets.enable": true,
+    "vim.neovimUseConfigFile": true,
+    "vim.replaceWithRegister": true,
+    "vim.autoSwitchInputMethod.enable": true,
+    "vim.camelCaseMotion.enable": true,
+    "vim.changeWordIncludesWhitespace": true,
+    "vim.easymotion": true,
+    "vim.showMarksInGutter": true,
+    "vim.smartRelativeLine": true,
+    "vim.visualstar": true
+}
